@@ -7,7 +7,8 @@ Feito no tutorial do canal **Vinícius Dev** no YouTube.
 
 ## Como jogar
 
-- Abra o `index.html` no navegador (ou jogue online pelo link na descrição do vídeo).
+- **Jogue online:** https://pula-capivara.vercel.app
+- Ou abra o `index.html` no navegador.
 - **Espaço**, **seta pra cima**, clique ou toque na tela para pular.
 
 ## O que tem no código (`jogo.js`)
